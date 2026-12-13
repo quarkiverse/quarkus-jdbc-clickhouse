@@ -22,15 +22,15 @@
     <tag>HEAD</tag>
   </scm>
   <properties>
-    <compiler-plugin.version>3.14.1</compiler-plugin.version>
-    <maven.compiler.source>21</maven.compiler.source>
-    <maven.compiler.target>21</maven.compiler.target>
-    <maven.compiler.release>21</maven.compiler.release>
-    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-    <quarkus.version>4.0.0</quarkus.version>
-    <clickhouse.driver.version>0.11.2</clickhouse.driver.version>
-    <testcontainers.clickhouse.version>1.21.4</testcontainers.clickhouse.version>
+      <compiler-plugin.version>3.14.1</compiler-plugin.version>
+      <maven.compiler.source>21</maven.compiler.source>
+      <maven.compiler.target>21</maven.compiler.target>
+      <maven.compiler.release>21</maven.compiler.release>
+      <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+      <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+      <quarkus.version>4.0.2</quarkus.version>
+      <clickhouse.driver.version>0.11.3</clickhouse.driver.version>
+      <testcontainers.clickhouse.version>1.21.4</testcontainers.clickhouse.version>
   </properties>
   <dependencyManagement>
     <dependencies>
