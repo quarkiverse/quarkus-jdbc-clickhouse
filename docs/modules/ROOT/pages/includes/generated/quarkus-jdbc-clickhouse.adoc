@@ -1,0 +1,375 @@
+[.configuration-legend]
+icon:lock[title=Fixed at build time] Configuration property fixed at build time - All other configuration properties are overridable at runtime
+[.configuration-reference.searchable, cols="80,.^10,.^10"]
+|===
+
+h|[.header-title]##Configuration property##
+h|Type
+h|Default
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-client-name]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-client-name[`+++quarkus.datasource.clickhouse.client-name+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.client-name+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.client-name+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.client-name+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Client name sent by the ClickHouse JDBC driver.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_CLIENT_NAME+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_CLIENT_NAME+++`
+endif::add-copy-button-to-env-var[]
+--
+|string
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-compress]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-compress[`+++quarkus.datasource.clickhouse.compress+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.compress+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.compress+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.compress+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Enables request compression.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_COMPRESS+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_COMPRESS+++`
+endif::add-copy-button-to-env-var[]
+--
+|boolean
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-decompress]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-decompress[`+++quarkus.datasource.clickhouse.decompress+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.decompress+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.decompress+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.decompress+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Enables response decompression.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_DECOMPRESS+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_DECOMPRESS+++`
+endif::add-copy-button-to-env-var[]
+--
+|boolean
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-connection-timeout]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-connection-timeout[`+++quarkus.datasource.clickhouse.connection-timeout+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.connection-timeout+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.connection-timeout+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.connection-timeout+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Connection timeout passed to the ClickHouse driver.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_CONNECTION_TIMEOUT+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_CONNECTION_TIMEOUT+++`
+endif::add-copy-button-to-env-var[]
+--
+|string
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-socket-timeout]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-socket-timeout[`+++quarkus.datasource.clickhouse.socket-timeout+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.socket-timeout+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.socket-timeout+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.socket-timeout+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Socket timeout passed to the ClickHouse driver.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_SOCKET_TIMEOUT+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_SOCKET_TIMEOUT+++`
+endif::add-copy-button-to-env-var[]
+--
+|string
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-socket-keepalive]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-socket-keepalive[`+++quarkus.datasource.clickhouse.socket-keepalive+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.socket-keepalive+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.socket-keepalive+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.socket-keepalive+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Enables TCP keepalive on sockets created by the ClickHouse driver.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_SOCKET_KEEPALIVE+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_SOCKET_KEEPALIVE+++`
+endif::add-copy-button-to-env-var[]
+--
+|boolean
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-ssl]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-ssl[`+++quarkus.datasource.clickhouse.ssl+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.ssl+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.ssl+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.ssl+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Enables SSL.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_SSL+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_SSL+++`
+endif::add-copy-button-to-env-var[]
+--
+|boolean
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-ssl-mode]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-ssl-mode[`+++quarkus.datasource.clickhouse.ssl-mode+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.ssl-mode+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.ssl-mode+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.ssl-mode+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+SSL mode used by the ClickHouse driver.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_SSL_MODE+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_SSL_MODE+++`
+endif::add-copy-button-to-env-var[]
+--
+|string
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-use-server-time-zone]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-use-server-time-zone[`+++quarkus.datasource.clickhouse.use-server-time-zone+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.use-server-time-zone+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.use-server-time-zone+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.use-server-time-zone+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Uses the server time zone when reading temporal values.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_USE_SERVER_TIME_ZONE+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_USE_SERVER_TIME_ZONE+++`
+endif::add-copy-button-to-env-var[]
+--
+|boolean
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-use-time-zone]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-use-time-zone[`+++quarkus.datasource.clickhouse.use-time-zone+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.use-time-zone+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.use-time-zone+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.use-time-zone+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Explicit time zone used by the ClickHouse driver.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_USE_TIME_ZONE+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_USE_TIME_ZONE+++`
+endif::add-copy-button-to-env-var[]
+--
+|string
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-session-id]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-session-id[`+++quarkus.datasource.clickhouse.session-id+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.session-id+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.session-id+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.session-id+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Session identifier.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_SESSION_ID+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_SESSION_ID+++`
+endif::add-copy-button-to-env-var[]
+--
+|string
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-session-check]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-session-check[`+++quarkus.datasource.clickhouse.session-check+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.session-check+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.session-check+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.session-check+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Enables session validation.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_SESSION_CHECK+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_SESSION_CHECK+++`
+endif::add-copy-button-to-env-var[]
+--
+|boolean
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-beta-row-binary-for-simple-insert]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-beta-row-binary-for-simple-insert[`+++quarkus.datasource.clickhouse.beta-row-binary-for-simple-insert+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.beta-row-binary-for-simple-insert+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.beta-row-binary-for-simple-insert+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.beta-row-binary-for-simple-insert+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Enables the beta row binary optimization for simple inserts.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_BETA_ROW_BINARY_FOR_SIMPLE_INSERT+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_BETA_ROW_BINARY_FOR_SIMPLE_INSERT+++`
+endif::add-copy-button-to-env-var[]
+--
+|boolean
+|
+
+a| [[quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-properties-properties]] [.property-path]##link:#quarkus-jdbc-clickhouse_quarkus-datasource-clickhouse-properties-properties[`+++quarkus.datasource.clickhouse.properties."properties"+++`]##
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource.clickhouse.properties."properties"+++[]
+endif::add-copy-button-to-config-props[]
+
+
+`+++quarkus.datasource."datasource-name".clickhouse.properties."properties"+++`
+ifdef::add-copy-button-to-config-props[]
+config_property_copy_button:+++quarkus.datasource."datasource-name".clickhouse.properties."properties"+++[]
+endif::add-copy-button-to-config-props[]
+
+[.description]
+--
+Additional raw ClickHouse JDBC properties appended as-is.
+
+
+ifdef::add-copy-button-to-env-var[]
+Environment variable: env_var_with_copy_button:+++QUARKUS_DATASOURCE_CLICKHOUSE_PROPERTIES__PROPERTIES_+++[]
+endif::add-copy-button-to-env-var[]
+ifndef::add-copy-button-to-env-var[]
+Environment variable: `+++QUARKUS_DATASOURCE_CLICKHOUSE_PROPERTIES__PROPERTIES_+++`
+endif::add-copy-button-to-env-var[]
+--
+|Map<String,String>
+|
+
+|===
+
