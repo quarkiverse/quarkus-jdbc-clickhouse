@@ -70,6 +70,11 @@
       <artifactId>dec</artifactId>
       <version>0.1.2</version>
     </dependency>
+    <dependency>
+      <groupId>com.aayushatharva.brotli4j</groupId>
+      <artifactId>brotli4j</artifactId>
+      <version>1.24.0</version>
+    </dependency>
   </dependencies>
   <build>
     <plugins>
