@@ -52,6 +52,10 @@ can still be passed through `...clickhouse.properties.*`.
 
 include::includes/quarkus-jdbc-clickhouse.adoc[leveloffset=+1, opts=optional]
 
+== Generated Configuration Reference
+
+include::includes/generated/quarkus-jdbc-clickhouse.adoc[]
+
 == Testing
 
 The extension uses the standard Quarkus extension layout with a separate `integration-tests` module.
