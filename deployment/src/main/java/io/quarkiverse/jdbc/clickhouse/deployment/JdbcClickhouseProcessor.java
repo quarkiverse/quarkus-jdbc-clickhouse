@@ -14,6 +14,7 @@ import io.quarkus.deployment.annotations.BuildProducer;
 import io.quarkus.deployment.annotations.BuildStep;
 import io.quarkus.deployment.builditem.FeatureBuildItem;
 import io.quarkus.deployment.builditem.SslNativeConfigBuildItem;
+import io.quarkus.deployment.builditem.nativeimage.RuntimeInitializedPackageBuildItem;
 import io.quarkus.devservices.datasource.common.DevServicesDatasourceConfigurationHandlerBuildItem;
 
 @SuppressWarnings("unused")
@@ -61,5 +62,10 @@ class JdbcClickhouseProcessor {
     @BuildStep
     void registerDefaultDbType(BuildProducer<DefaultDataSourceDbKindBuildItem> dbKind) {
         dbKind.produce(new DefaultDataSourceDbKindBuildItem(DB_KIND));
+    }
+
+    @BuildStep
+    RuntimeInitializedPackageBuildItem initializeZstdAtRuntime() {
+        return new RuntimeInitializedPackageBuildItem("com.github.luben.zstd");
     }
 }
