@@ -16,6 +16,7 @@ import io.quarkus.deployment.builditem.FeatureBuildItem;
 import io.quarkus.deployment.builditem.SslNativeConfigBuildItem;
 import io.quarkus.deployment.builditem.nativeimage.RuntimeInitializedPackageBuildItem;
 import io.quarkus.devservices.datasource.common.DevServicesDatasourceConfigurationHandlerBuildItem;
+import io.quarkus.deployment.builditem.nativeimage.NativeImageResourcePatternsBuildItem;
 
 @SuppressWarnings("unused")
 class JdbcClickhouseProcessor {
@@ -67,5 +68,15 @@ class JdbcClickhouseProcessor {
     @BuildStep
     RuntimeInitializedPackageBuildItem initializeZstdAtRuntime() {
         return new RuntimeInitializedPackageBuildItem("com.github.luben.zstd");
+    }
+
+    @BuildStep
+    NativeImageResourcePatternsBuildItem includeZstdNativeLibraries() {
+        return NativeImageResourcePatternsBuildItem.builder()
+                .includeGlobs(
+                        "**/libzstd-jni-*.so",
+                        "**/libzstd-jni-*.dylib",
+                        "**/libzstd-jni-*.dll")
+                .build();
     }
 }
