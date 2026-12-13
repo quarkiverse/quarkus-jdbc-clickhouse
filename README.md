@@ -9,6 +9,22 @@
 
 Quarkus JDBC ClickHouse is a Quarkus extension for the ClickHouse database.
 
+## Compatibility
+
+| Extension version | Quarkus baseline | Minimum Java |
+|-------------------|------------------|--------------|
+| 3.0.3             | 3.32.0           | 17           |
+| 4.x (main)        | 4.0.2            | 21           |
+
+The main branch targets Quarkus 4.
+
+The 3.x branch preserves compatibility with Quarkus 3.
+
+Extension versions 4.x are not compatible with Quarkus 3.
+
+The table lists build baselines, not a guarantee of
+compatibility with every Quarkus version.
+
 ## Configuration
 
 Besides the standard `quarkus.datasource.jdbc.*` settings, the extension also supports
